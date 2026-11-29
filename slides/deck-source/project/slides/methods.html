@@ -1,0 +1,9 @@
+<section id="methods" data-transition="fade">
+<div class="head"><p class="kicker">Methodology</p><h2>Ten models, one fair comparison</h2></div>
+<div class="row" style="align-items:stretch">
+<div class="card"><p class="tag">From class</p><ul><li>Decision Tree (depth tuned by 3-fold CV)</li><li>k-Nearest Neighbours (k tuned)</li><li>Naive Bayes</li><li>Logistic Regression</li></ul></div>
+<div class="card"><p class="tag">Beyond class</p><ul><li>Random Forest and XGBoost</li><li>SMOTE vs. class weights</li><li>Randomized hyper-parameter search</li><li>Decision-threshold tuning</li><li>SHAP explanations</li></ul></div>
+</div>
+<p><b>Metrics:</b> precision, recall and F1 on the blast class, plus PR-AUC. <span class="muted">Not accuracy.</span></p><div class="footer"><p>Fake Earthquakes · CS513 Final Project</p><p class="num"></p></div>
+<aside>Speaker: Ami. All models share the same features, split and evaluation code, so the comparison is fair. Imbalance is handled with class weights (or SMOTE, which creates synthetic blast examples). Precision = of the events we flag as blasts, how many really are. Recall = of all real blasts, how many we catch. F1 balances both. PR-AUC summarises the precision-recall trade-off across all thresholds.</aside>
+</section>

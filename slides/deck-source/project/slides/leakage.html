@@ -1,0 +1,12 @@
+<section id="leakage" class="dark" data-transition="fade">
+<div class="head"><p class="kicker">Critical check</p><h2>We caught the model cheating, twice</h2></div>
+<div class="row" style="align-items:flex-start">
+<div class="col" style="width:700px">
+<div class="callout"><p><b>Leak 1: depth error.</b> When an analyst sets a depth by hand, the network writes a placeholder error of 31.61 km. We removed that column.</p></div>
+<div class="callout"><p><b>Leak 2: depth itself.</b> Analysts set the depth by hand for 98% of blasts. The depth is written <i>after</i> they decide it's a blast.</p></div>
+<p class="muted">On the 32 blasts in 2024 with a computed depth, the depth model catches only <b>13</b>.</p>
+</div>
+<div class="fig grow" style="padding:16px"><img src="/_blob/2b9f6f0b83cfe750fa3a9e576643a3d6" alt="Bar chart: 9% of earthquakes but 97 to 100% of each blast type have an analyst-set depth" style="width:860px;height:348px"></div>
+</div><div class="footer"><p>Fake Earthquakes · CS513 Final Project</p><p class="num"></p></div>
+<aside>Speaker: Disha. Most important slide for credibility. First run: SHAP ranked depthError #2. It was a placeholder (31.61 km) on most blasts, so we removed it. Digging further: 98% of blasts have a hand-set depth (placeholder error or a whole-number depth) vs. 9% of earthquakes. So the depth-based 0.966 is fine for cleaning an already-reviewed catalog, but not for screening new events before review. Test: of 32 blasts in 2024 whose depth was actually computed, the depth model catches 13 (41%); the no-depth model with mine data catches 25 (78%). Next slide: what happens without depth.</aside>
+</section>

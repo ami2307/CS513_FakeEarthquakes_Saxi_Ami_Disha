@@ -1,0 +1,16 @@
+<section id="shap" data-transition="fade">
+<div class="head"><p class="kicker">Explainability</p><h2>What the honest model learned</h2></div>
+<div class="row">
+<div class="fig"><img src="/_blob/19928536bb73d7ea2fca4dd0e7213856" alt="SHAP summary for the no-depth model: distance to surface mine has the largest impact, then longitude, latitude and hour of day" style="width:880px;height:554px"></div>
+<div class="col grow">
+<div class="cards" style="flex-direction:column;gap:20px">
+<div class="card" style="padding:24px 32px"><p><b>1 · Distance to a surface mine</b></p></div>
+<div class="card" style="padding:24px 32px"><p><b>2 · Location</b> (longitude, latitude)</p></div>
+<div class="card" style="padding:24px 32px"><p><b>3 · Hour of day</b></p></div>
+<div class="card" style="padding:24px 32px"><p><b>4 · Location quality</b> (horizontal error)</p></div>
+</div>
+<p class="small muted">Time alone scores F1 0.15. It only helps combined with place.</p>
+</div>
+</div><div class="footer"><p>Fake Earthquakes · CS513 Final Project</p><p class="num"></p></div>
+<aside>Speaker: Disha. SHAP for the no-depth + mines model. Each dot is one event; right pushes toward "blast", left toward "earthquake"; orange = high feature value, blue = low. Our second data source is now the single most important feature. Hour of day: midday values push toward blast. Why time alone fails: 39% of 351k earthquakes also happen in daytime, so daytime earthquakes outnumber blasts 40 to 1.</aside>
+</section>

@@ -1,0 +1,21 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2024-03-11T00:01:04.077Z,67.5443,-155.998,5.4,1.1,ml,,,,0.2,ak,ak02439f5v3x,2024-03-29T23:06:58.916Z,"80 km NNE of Kobuk, Alaska",earthquake,,0.5,,,reviewed,ak,ak
+2024-03-11T00:06:23.291Z,61.811,-151.6634,88.7,1.4,ml,,,,0.52,ak,ak02439f6z5l,2024-03-29T22:14:56.524Z,"24 km SW of Skwentna, Alaska",earthquake,,0.6,,,reviewed,ak,ak
+2024-03-11T00:09:57.579Z,35.54916667,-96.7395,4.82,0.43,ml,24,117,0.01349735136,0.1,ok,ok2024exxo,2024-05-23T18:23:29.994Z,"8 km NW of Prague, Oklahoma",earthquake,,0.2,0.1,5,reviewed,ok,ok
+2024-03-11T00:11:50.400Z,18.548666666667,-66.7155,87.81,3.39,md,29,186,0.1903,0.12,pr,pr71442753,2024-05-18T21:24:24.040Z,"8 km N of Arecibo, Puerto Rico",earthquake,0.67,0.44,0.075341907315056,14,reviewed,pr,pr
+2024-03-11T00:12:00.010Z,19.158333333333,-155.47283333333,31.7,1.78,md,29,240,0.01054,0.1,hv,hv74133426,2024-03-11T22:05:54.420Z,"4 km S of Pāhala, Hawaii",earthquake,0.55,0.71,0.10707741466825,23,reviewed,hv,hv
+2024-03-11T17:53:26.030Z,34.48133333,-97.20416667,0.5,1.39,ml,24,83,0.1475710415,0.65,ok,ok2024ezgq,2024-03-26T15:22:51.691Z,"8 km WSW of Davis, Oklahoma",quarry blast,,1.4,0.33,10,reviewed,ok,ok
+2024-03-11T19:00:43.620Z,46.011333333333,-112.463,-2,1.27,ml,10,114,0.06358,0.1,mb,mb90042993,2024-03-11T23:13:16.150Z,"5 km E of Butte, Montana",quarry blast,0.53,31.61,0.26283514656669,8,reviewed,mb,mb
+2024-03-11T19:12:33.390Z,46.008166666667,-112.45466666667,-2,1.49,ml,11,81,0.06953,0.09,mb,mb90042998,2024-03-11T23:20:48.130Z,"6 km E of Butte, Montana",quarry blast,0.5,31.61,0.32344799250833,13,reviewed,mb,mb
+2024-03-11T21:04:07.020Z,33.839,-117.4923333,-0.51,1.62,ml,47,49,0.04489,0.25,ci,ci40685744,2024-03-12T17:29:25.489Z,"5 km SSE of Home Gardens, CA",quarry blast,0.23,31.61,0.199,16,reviewed,ci,ci
+2024-03-12T18:49:45.140Z,34.9945,-118.1975,-0.93,1.63,ml,11,61,0.1182,0.21,ci,ci40686184,2024-03-13T21:44:21.486Z,"7 km SSW of Mojave, CA",quarry blast,0.59,31.61,0.177,39,reviewed,ci,ci
+2024-03-11T19:33:10.259Z,64.9925,-147.3789,0,1.4,ml,,,,0.3,ak,ak02439qnyzv,2024-03-29T23:29:12.011Z,"11 km ENE of Fox, Alaska",explosion,,0,,,reviewed,ak,ak
+2024-03-11T22:18:34.410Z,46.302833333333,-118.0495,-0.5,1.44,ml,16,88,0.09382,0.27,uw,uw61980627,2024-03-12T16:27:26.210Z,"6 km WSW of Dayton, Washington",explosion,0.44,31.61,0.1103441827281,7,reviewed,uw,uw
+2024-03-12T21:07:02.240Z,49.293666666667,-120.47183333333,-0.62,1.87,ml,6,226,0.5547,0.67,uw,uw61980767,2024-04-22T06:38:36.200Z,"18 km S of Princeton, Canada",explosion,3.89,31.61,0.099138675900149,3,reviewed,uw,uw
+2024-03-12T21:43:19.519Z,64.9844,-147.3828,0,1.4,ml,,,,0.25,ak,ak0243bfgcjl,2024-04-01T22:41:33.330Z,"11 km ENE of Fox, Alaska",explosion,,0,,,reviewed,ak,ak
+2024-03-12T23:15:43.800Z,46.9695,-122.22733333333,-0.4,1.32,ml,26,164,0.01822,0.14,uw,uw61989641,2024-04-22T06:47:01.070Z,"1 km S of Kapowsin, Washington",explosion,0.39,31.61,0.15533928936947,13,reviewed,uw,uw
+2024-03-03T20:09:33.659Z,43.6584,-105.266,0,3.1,ml,19,75,1.002,0.36,us,us6000mgii,2024-05-10T21:25:59.040Z,"20 km ESE of Wright, Wyoming",mining explosion,7.49,1.263,0.045,66,reviewed,us,us
+2024-03-04T17:15:09.863Z,43.54,-70.6211,0,1.9,ml,14,152,0.511,0.49,us,us7000m3mj,2024-05-15T17:35:06.040Z,"3 km WSW of Dayton, Maine",mining explosion,1.17,1.846,0.097,14,reviewed,us,us
+2024-03-07T18:29:41.643Z,47.4274,-92.7668,0,2.9,ml,9,73,1.004,0.52,us,us6000ming,2024-05-15T17:35:03.040Z,"7 km S of Buhl, Minnesota",mining explosion,2.93,1.901,0.105,12,reviewed,us,us
+2024-03-08T18:06:07.085Z,47.5308,-92.7182,0,2.7,ml,22,78,0.924,0.55,us,us7000m48j,2024-05-15T17:35:02.040Z,"2 km NNE of Kinney, Minnesota",mining explosion,2.05,1.934,0.105,12,reviewed,us,us
+2024-03-11T19:23:31.044Z,43.7682,-105.2945,0,3.3,ml,17,80,0.975,1.13,us,us7000m4qi,2024-05-18T21:24:31.040Z,"16 km E of Wright, Wyoming",mining explosion,6.13,1.729,0.042,74,reviewed,us,us

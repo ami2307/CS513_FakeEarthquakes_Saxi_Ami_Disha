@@ -1,0 +1,11 @@
+<section id="results" data-transition="fade">
+<div class="head"><p class="kicker">Results</p><h2>Tree ensembles win clearly</h2></div>
+<div class="row">
+<div class="fig"><img src="/_blob/6d34ec5149885b3b40dc0c90b914bc05" alt="Bar chart of F1 on the blast class for ten models, from XGBoost tuned with threshold at 0.966 down to Naive Bayes at 0.143" style="width:1060px;height:515px"></div>
+<div class="col grow">
+<div class="callout"><p class="big">0.966</p><p>F1 for tuned XGBoost on 2024 data</p><p class="small muted">precision 0.962 · recall 0.970</p></div>
+<p class="small">5-fold cross-validation gives the same ranking (spread ≤ 0.004 for tree models). <b>But this uses depth: see next slide.</b></p>
+</div>
+</div><div class="footer"><p>Fake Earthquakes · CS513 Final Project</p><p class="num"></p></div>
+<aside>Speaker: Ami. Best model from class: Decision Tree, F1 0.913. Beyond class: Random Forest 0.957, XGBoost 0.962, tuned XGBoost with a validated threshold 0.966. Linear and distance-based models fall far behind (0.55–0.59): the boundary is a combination like "shallow AND daytime AND near a quarry", which a weighted sum cannot draw. Logistic Regression catches 98.6% of blasts but only 38% of its alarms are real (backup slide). SMOTE vs. class weights made almost no difference for XGBoost. Hand over: "Disha will now show why 0.966 is too optimistic."</aside>
+</section>

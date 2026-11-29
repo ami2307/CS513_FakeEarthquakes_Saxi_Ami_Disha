@@ -1,0 +1,75 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-28T19:24:45Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "Fake Earthquakes \u2013 CS513 Final Presentation",
+ "order": [
+  "cover",
+  "hook",
+  "problem",
+  "data",
+  "sample",
+  "eda-hour",
+  "eda-depth",
+  "prep",
+  "methods",
+  "results",
+  "leakage",
+  "mines",
+  "shap",
+  "conclusions",
+  "future",
+  "references",
+  "thanks",
+  "confusion",
+  "errors",
+  "multiclass"
+ ],
+ "cover": "cover",
+ "sections": {
+  "s1": {
+   "description": "Intro: the problem and the data",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "Exploration and preparation",
+   "start": "eda-hour"
+  },
+  "s3": {
+   "description": "Models and results",
+   "start": "methods"
+  },
+  "s4": {
+   "description": "Leakage, the second data source and explainability",
+   "start": "leakage"
+  },
+  "s5": {
+   "description": "Conclusions and references",
+   "start": "conclusions"
+  },
+  "s6": {
+   "description": "Backup slides (hidden)",
+   "start": "confusion"
+  }
+ },
+ "faces": {
+  "inter": {
+   "family": "Inter",
+   "href": "https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap"
+  },
+  "space-grotesk": {
+   "family": "Space Grotesk",
+   "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&display=swap"
+  }
+ },
+ "designSystems": []
+}

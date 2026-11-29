@@ -1,0 +1,16 @@
+<section id="data" data-transition="fade">
+<div class="head"><p class="kicker">Data</p><h2>Two public sources, joined by location</h2></div>
+<div class="row" style="align-items:stretch">
+<div class="card" style="flex:1.25"><p class="tag">Source 1 · events</p><h3>USGS Earthquake Catalog</h3>
+<ul class="small" style="font-size:26px"><li>359,391 analyst-reviewed events, 2022–2024, US region</li><li>Time, location, depth, magnitude, station and error statistics</li><li>Pulled from the API with our own script (20,000-row limit per call)</li></ul>
+<table style="font-size:26px;margin-top:8px">
+<tr><th style="width:55%">Class</th><th style="text-align:right">Events</th><th style="text-align:right">Share</th></tr>
+<tr><td>Earthquake</td><td style="text-align:right">351,370</td><td style="text-align:right">97.8%</td></tr>
+<tr class="hl"><td>Blasts (3 types)</td><td style="text-align:right">8,021</td><td style="text-align:right">2.2%</td></tr>
+</table></div>
+<div class="card"><p class="tag">Source 2 · context</p><h3>MSHA mine registry</h3>
+<ul class="small" style="font-size:26px"><li>47,123 US mines with coordinates and type (U.S. Dept. of Labor)</li><li>12,141 operating surface mines</li><li>Joined to each event as distance to the nearest mine</li></ul>
+<p class="small muted">Median distance to a surface mine: <b>3 km</b> for quarry blasts, <b>34 km</b> for earthquakes.</p></div>
+</div><div class="footer"><p>Fake Earthquakes · CS513 Final Project</p><p class="num"></p></div>
+<aside>Speaker: Saxi. Two real-world sources, neither a pre-packaged dataset. The USGS catalog gives the events and the label; only analyst-reviewed events are kept so labels are verified. The MSHA (Mine Safety and Health Administration) registry lists every US mine; we compute, for each event, the distance to the nearest operating surface mine, the number of surface mines within 10 km, and the distance to the nearest underground mine. Imbalance: a model that always says "earthquake" is 97.8% accurate and useless, which drives our choice of metrics.</aside>
+</section>

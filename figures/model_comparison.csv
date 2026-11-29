@@ -1,0 +1,11 @@
+model,group,macro_F1,precision,recall,F1,PR_AUC,train_sec
+XGBoost (tuned + threshold),beyond,0.983,0.962,0.97,0.966,0.987,
+XGBoost (class weight),beyond,0.981,0.949,0.976,0.962,0.987,1.9
+XGBoost (tuned),beyond,0.98,0.947,0.977,0.961,0.987,80.4
+XGBoost + SMOTE,beyond,0.979,0.948,0.97,0.959,0.985,2.8
+Random Forest,beyond,0.978,0.955,0.959,0.957,0.98,6.6
+Decision Tree (tuned),class,0.955,0.853,0.982,0.913,0.845,11.5
+kNN (tuned k),class,0.785,0.444,0.86,0.585,0.634,2.9
+Logistic Regression + SMOTE,beyond,0.785,0.417,0.985,0.586,0.839,1.0
+Logistic Regression,class,0.766,0.383,0.986,0.552,0.842,0.7
+Naive Bayes,class,0.49,0.077,0.995,0.143,0.42,0.4
