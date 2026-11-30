@@ -138,6 +138,6 @@ Full table: `figures/model_comparison.csv`. Takeaways are at the end of `02_mode
 | | Saxi | Ami | Disha |
 |---|---|---|---|
 | Data | Download, cleaning, time features | EDA charts | Leakage analysis |
-| Models | Comparison Table, Cross-Validation | DT, kNN, NB, LR | RF, XGBoost, SMOTE, tuning |
+| Models | 5-fold cross-validation, shared evaluation code (src/evaluate.py) | DT, kNN, NB, LR | RF, XGBoost, SMOTE, tuning |
 | Results | Evaluation and comparison table | Confusion matrices | SHAP, misclassification map |
 | Slides | Intro, data, prep | Baselines, EDA | Advanced, conclusion |
